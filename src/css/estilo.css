@@ -1,0 +1,590 @@
+body{
+    font-family: 'Montserrat', sans-serif;
+    background-color: #B3B3B3;
+    margin: 0;
+    padding: 0;
+    background-color: #B3B3B3;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    align-items: center;
+    padding: 20px 40px ;
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    align-items: center;
+    padding: 20px 40px;
+    /* --- AÑADIR ESTAS LÍNEAS --- */
+    position: sticky; /* O 'fixed' si prefieres */
+    top: 0;
+    z-index: 1000; /* Se asegura de que siempre esté por encima de todo */
+}
+
+header h1 {
+    color: black;
+    margin: 0px;
+    font-size: 2.5em;
+}
+nav a {
+    color: #333;
+    text-decoration: none;
+    padding: 10px 15px;
+    font-size: 1.1em;
+    border-bottom: 3px solid transparent; /* Borde inferior transparente por defecto */
+    transition: border-bottom-color 0.3s;
+}
+nav a:hover {
+    border-bottom-color: #ccc;
+}
+nav a.active {
+    color: #007bff;
+    border-bottom-color: #007bff;
+}
+main {
+    padding: 20px 40px;
+}
+#Menu{
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.conte_items{
+    display: flex;
+    padding: auto;
+    align-items: center;
+    text-align: left;
+    margin-left: 120px;
+
+}
+.conte_nido{
+    align-items: center;
+    padding-right: 250px;
+}
+#Menu h2 {
+    padding-top:0px ;
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+    font-size: 50px;
+
+}
+.contenido {
+    display: none; /* Ocultamos todos los contenidos por defecto */
+
+
+}
+.conte_items img{
+    border-radius: 50%;
+    margin-right: 100px;
+    margin-left: 50px;
+
+}
+.bottom {
+    position: fixed;
+    bottom: 30px;
+    background-color:rgba(0,0,0,0.3);
+    width: 40%;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    right: 30%;
+    border-radius: 50px;
+}
+.bottom a {
+    color: white;
+}
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 36px;
+}
+h3.left {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+h3.right {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.evento_pasado {
+    background-color: #E0E0E0;
+    border: 2px solid #000000;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 20px auto;
+    width: 80%;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+.evento_pasado img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+.evento_prox {
+    background-color: #E0E0E0;
+    border: 2px solid #000000;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 20px auto;
+    width: 80%;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+.evento_prox img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+p {
+    text-align: center;
+    margin: 10px 0;
+}
+.Eventos {
+    display: flex;
+    justify-content: space-between;
+}
+.eventos_proximos {
+    width: 50%;
+}
+.eventos_pasados {
+    width: 50%;
+}
+.titulo_eventos {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+
+.reservation-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.5em;
+    color: #000000;
+    margin-bottom: 10px;
+}
+p {
+    font-size: 1.2em;
+    color: #000000;
+    margin-bottom: 30px;
+}
+
+.reservation-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.form-row {
+    display: flex;
+    gap: 10px;
+}
+
+label {
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #000000;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    font-size: 1rem;
+}
+
+input:focus, textarea:focus {
+    border-color: #AB902D;
+    outline: none;
+}
+
+.submit-btn {
+    background-color: #AB902D;
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.3em;
+    border: none;
+    border-radius: 5px;
+    padding: 15px 30px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --- NUEVOS ESTILOS PARA CARRUSEL FULLSCREEN --- */
+
+.carrusel_container {
+    width: 100vw; /* 100% del ancho de la ventana */
+    height: 100vh; /* 100% de la altura de la ventana */
+    position: absolute; /* O 'fixed' si quieres que ignore el scroll */
+    top: 0;
+    left: 0;
+    overflow: hidden; /* Oculta lo que se salga del contenedor */
+    background: #000; /* Fondo negro mientras carga la imagen */
+}
+
+.carrusel {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+    min-width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    position: relative; /* Para posicionar el texto encima */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* La imagen cubre todo el espacio sin deformarse */
+    display: block;
+    /* Efecto de filtro oscuro para que el texto resalte más */
+    filter: brightness(0.6);
+}
+
+.slide p {
+    position: absolute; /* Posiciona el texto sobre la imagen */
+    color: #fff;
+    text-align: center;
+    max-width: 800px;
+    padding: 20px;
+    font-size: 1.5em; /* Aumentamos el tamaño de la fuente */
+    line-height: 1.6;
+    /* Sombra para mejorar la legibilidad del texto */
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+}
+
+#prevBtn, #nextBtn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.4);
+    color: white;
+    border: none;
+    padding: 15px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+    z-index: 10; /* Se asegura de que los botones estén por encima de todo */
+    transition: background-color 0.3s;
+}
+
+#prevBtn { left: 20px; }
+#nextBtn { right: 20px; }
+
+#prevBtn:hover, #nextBtn:hover {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+
+
+
+
+
+
+
+
+.location-section {
+    background-color: #B3B3B3;
+    color: #1E1E1E;
+    padding: 50px;
+    margin-top: 20px;
+}
+
+.location-section h2 {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 3em;
+    margin-bottom: 40px;
+}
+
+.location-content {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.map-container {
+    flex: 1;
+}
+
+.map-container img {
+    width: 100%;
+    display: block;
+    border: 3px solid #B3B3B3;
+}
+
+.text-container {
+    flex: 1;
+}
+
+.text-container h3 {
+    font-size: 1.8em;
+    font-family: 'Playfair Display', serif;
+    margin-top: 0;
+}
+
+.text-container p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    font-weight: 300;
+}
+
+.map-link {
+    color: #5e6062;
+    word-break: break-all;
+}
+
+
+
+
+
+
+
+/* --- ESTILOS PARA LA SECCIÓN DE RESEÑAS --- */
+
+.reseña-contenedor {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 40px;
+    background-color: #f4f4f4;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    font-family: serif; /* Usamos una fuente con serifa para un look más clásico */
+}
+
+.reseña-contenedor h1 {
+    font-size: 2.2em;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+/* Estructura para las estrellas interactivas */
+.estrellas-rating {
+    display: flex;
+    flex-direction: row-reverse; /* Invierte el orden para el efecto hover */
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.estrellas-rating input[type="radio"] {
+    display: none; /* Ocultamos los círculos de los radio buttons */
+}
+
+.estrellas-rating label {
+    font-size: 2.5rem; /* Tamaño de las estrellas */
+    color: #d1d1d1;   /* Color de estrellas inactivas */
+    cursor: pointer;
+    transition: color 0.2s;
+    padding: 0 5px;
+}
+
+/* Efecto al pasar el mouse: se pintan las estrellas */
+.estrellas-rating:not(:hover) input[type="radio"]:checked ~ label,
+.estrellas-rating:hover label {
+    color: #FFD700; /* Dorado */
+}
+
+.estrellas-rating input[type="radio"]:hover ~ label {
+    color: #FFD700;
+}
+
+/* Estilos del formulario dentro del contenedor de reseñas */
+.reseña-formulario {
+    text-align: left;
+}
+
+.reseña-formulario .form-group {
+    margin-bottom: 20px;
+}
+
+.reseña-formulario label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 1.1em;
+    color: #555;
+}
+
+.reseña-formulario input[type="text"],
+.reseña-formulario textarea {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background-color: transparent;
+    border-bottom: 1px solid #aaa; /* Línea inferior sutil */
+    font-size: 1em;
+    font-family: sans-serif; /* Cambiamos a una fuente más legible para los campos */
+    transition: border-bottom-color 0.3s;
+}
+
+.reseña-formulario input[type="text"]:focus,
+.reseña-formulario textarea:focus {
+    outline: none;
+    border-bottom-color: #AB902D; /* Dorado al seleccionar */
+}
+
+.reseña-formulario textarea {
+    resize: vertical; /* Permite que el usuario cambie la altura */
+    min-height: 100px;
+}
+
+/* El botón de enviar usará el mismo estilo que el de reservas */
+.reseña-formulario .submit-btn {
+    width: 100%;
+    margin-top: 10px;
+}
+
+
+/* --- ESTILOS RESPONSIVOS --- */
+@media (max-width: 768px) {
+    /* ... (tus otros estilos responsivos) ... */
+
+    /* --- AÑADE ESTA REGLA --- */
+    nav a.active {
+        border-bottom-color: transparent; /* El borde inferior se hace transparente en móvil */
+    }
+
+    header {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    nav a {
+        padding: 10px 5px;
+        font-size: 1em;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    .conte_items {
+        flex-direction: column;
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .conte_nido {
+        padding-right: 0;
+        padding-bottom: 20px;
+    }
+
+    .conte_items img {
+        margin: 0 auto;
+    }
+
+    .Eventos {
+        flex-direction: column;
+    }
+
+    .eventos_proximos,
+    .eventos_pasados {
+        width: 100%;
+    }
+
+    .titulo_eventos {
+        flex-direction: column;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .bottom {
+        width: 90%;
+        right: 5%;
+        bottom: 10px;
+        padding: 5px 0;
+    }
+
+    .bottom a {
+        font-size: 0.8em;
+        padding: 5px;
+    }
+
+    .location-content {
+        flex-direction: column;
+    }
+
+    .slide p {
+        font-size: 1.2em;
+    }
+}
+

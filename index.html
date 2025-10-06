@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/css/estilo.css">
+    <title>Shelbys Bar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com" /ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="encavesado">
+        <h1 class="titulo">Shelbys Bar</h1>
+        <nav class="navegacion">
+            <a href="#" class="active" onclick="mostrarContenido('Inicio', event)">Inicio </a>
+            <a href="#" onclick="mostrarContenido('Menu', event)">Menú </a>
+            <a href="#" onclick="mostrarContenido('Eventos', event)">Eventos</a>
+            <a href="#" onclick="mostrarContenido('Reservas', event)">Reservas</a>
+            <a href="#" onclick="mostrarContenido('ubicación', event)">Ubicación</a>
+            <a href="#" onclick="mostrarContenido('Rsenas', event)">Reseñas</a>
+        </nav>
+    </header>
+
+    <main>
+        <div id ="Inicio"class ="contenido "style= "display: block;">
+            <section>
+    <div class="carrusel_container">
+      <div class="carrusel">
+        <div class="slide">
+          <img src="src/images/Imagen de WhatsApp 2025-09-29 a las 14.19.51_a5eebd64.jpg" alt="Imagen 1">
+          <p>El letrero de neón de Shelby's parpadeaba, un faro en la noche para almas sedientas.
+            Dentro, el aire era espeso con el humo de la risa y el tintineo de vasos.
+            Era un lugar donde las historias nacían y se contaban,
+            donde los extraños se convertían en amigos y los viejos amigos se convertían en familia.</p>
+        </div>
+
+        <div class="slide">
+          <img src="src/images/Imagen de WhatsApp 2025-09-29 a las 14.19.52_8a701746.jpg" alt="Imagen 2">
+          <p>Shelby, la dueña del bar, era una mujer con el corazón de oro y la lengua afilada.
+            Conocía cada historia, cada secreto, cada alegría y cada pena de sus clientes.
+             Había construido Shelby's desde cero, un santuario para aquellos que buscaban
+             consuelo o celebración.</p>
+        </div>
+
+        <div class="slide">
+          <img src="src/images/Imagen de WhatsApp 2025-09-29 a las 14.19.58_75241c06.jpg" alt="Imagen 3">
+          <p>Una noche, una tormenta azotó la ciudad, dejando las calles desiertas.
+             Solo unos pocos valientes se aventuraron en Shelby's,
+             buscando refugio del viento aullante y la lluvia torrencial.
+             Entre ellos había un viajero solitario, un músico con una
+             guitarra y una melodía en el corazón.</p>
+        </div>
+      </div>
+
+      <button id="prevBtn" aria-label="Anterior">Anterior</button>
+      <button id="nextBtn" aria-label="Siguiente">Siguiente</button>
+    </div>
+  </section>
+
+  <script src="carrusel.js" defer></script>
+
+    <nav class="bottom">
+            <a href="#" onclick="mostrarContenido('Menu', event)">Menú </a>
+            <a href="#" onclick="mostrarContenido('Eventos', event)">Eventos</a>
+            <a href="#" onclick="mostrarContenido('Reservas', event)">Reservas</a>
+            <a href="#" onclick="mostrarContenido('ubicación', event)">Ubicación</a>
+            <a href="#" onclick="mostrarContenido('Rsenas', event)">Reseñas</a>
+    </nav>
+
+        </div>
+        <div id ="Menu"class ="contenido">
+            <h2>Menú</h2>
+            <div class = "conte_items"class ="contenido">
+                <div class= "conte_nido"class ="contenido">
+                    <p>ATARDECER EN LA HUASTECA ........................ $150 <br>
+                        Cierra los ojos y siente la brisa. Una mezcla refrescante y cítrica que <br>
+                        captura los colores de un atardecer en Hidalgo. Ideal para empezar la <br>
+                        noche. (Ginebra, jugo de naranja, pulpa de maracuyá, agua tónica)</p>
+                </div>
+                <img src="src/images/7507a83d5ced5bc520da23f9f532d4d263ecd5d4.png" alt=" " width="200px" height="200px">
+            </div>
+            <div class = "conte_items"class ="contenido">
+                <div class= "conte_nido"class ="contenido">
+                    <p>BESO DE HUMO 🔥 .......................................... $165<br>
+                        Un viaje directo a Oaxaca en cada sorbo. Mezcal joven abrazado por <br>
+                        piña tatemada y un toque picante que despierta los sentidos. (Mezcal <br>
+                        Espadín, piña tatemada, limón, jarabe de chile serrano)</p>
+                </div>
+                <img src="src/images/282216ce3dd6f195adc313b1af583335a83cd78f.png" alt=" " width="200px" height="200px">
+            </div><div class = "conte_items"class ="contenido">
+                <div class= "conte_nido"class ="contenido">
+                    <p>NOCHE PÚRPURA ............................................ $140 <br>
+                        Elegante y floral. La bebida perfecta para una conversación interesante.<br>
+                        Su color, derivado de las violetas, te va a encantar. (Vodka, licor de<br>
+                        violetas, jugo de arándano blanco, limón real)</p>
+                </div>
+                <img src="src/images/46cc18a9054b8998d14d3bc8e54d3d2379b6796c.png" alt=" " width="200px" height="200px">
+            </div><div class = "conte_items"class ="contenido">
+                <div class= "conte_nido"class ="contenido">
+                    <p>LEYENDA DEL CORSARIO ................................ $160<br>
+                        Se dice que esta era la bebida de los piratas del Caribe para <br>
+                        celebrar sus tesoros. Ron añejo mezclado con nuestra horchata <br>
+                        casera y un toque de canela. Cremoso y audaz. (Ron Añejo, horchata <br>
+                        de arroz artesanal, canela, nuez moscada)</p>
+                </div>
+                <img src="src/images/5dcaa5257d267bd24ad5a63b9df84534ff9ea088.png" alt=" " width="200px" height="200px">
+            </div>
+        </div>
+        <dvi id ="Eventos"class ="contenido">
+            <h1>Eventos</h1>
+            <div class="titulo_eventos">
+                <h2>Próximos Eventos</h2>
+                <h2>Eventos pasados</h2>
+            </div>
+
+    <section class="Eventos">
+        <div class="eventos_proximos">
+            <div class="evento_prox">
+                <h3 class="left">Música en vivo</h3>
+                <img src="src/images/Gemini_Generated_Image_clmii7clmii7clmi.png" alt="Imagen del evento">
+                <p>Únete a nosotros para una noche de música en vivo con bandas locales.
+                    Disfruta de una variedad de géneros musicales mientras te relajas
+                    con tus amigos y familiares.</p>
+                    <p>Viernes 3 de octubre 8:30p.m</p>
+            </div>
+            <div class="evento_prox">
+                <h3 class="left">Comedia en vivo</h3>
+                <img src="src/images/Gemini_Generated_Image_erh1y4erh1y4erh1.png" alt="Imagen del evento">
+                <p>Únete a nosotros para una noche de comedia en vivo con talentosos comediantes.
+                    Ríe a carcajadas mientras disfrutas de un ambiente acogedor con tus amigos y familiares.</p>
+                    <p>Lunes 6 de octubre 9:00p.m</p>
+            </div>
+        </div>
+
+        <div class="eventos_pasados">
+            <div class="evento_pasado">
+                <h3 class="right">Noche de Karaoke</h3>
+                <img src="src/images/Gemini_Generated_Image_clmii8clmii8clmi.png" alt="Imagen del evento">
+                <p>Revive la diversión de nuestra noche de karaoke.
+                    Cantamos nuestras canciones favoritas y disfrutamos de una noche llena de risas y buena compañía.</p>
+                    <p>Viernes 26 de septiembre 8:00p.m</p>
+            </div>
+            <div class="evento_pasado">
+                <h3 class="right">Partido de baloncesto</h3>
+                <img src="src/images/Gemini_Generated_Image_erh1y4erh1y4erh1 (1).png" alt="Imagen del evento">
+                <p>Revive la emoción de nuestro partido de baloncesto.
+                    Disfrutamos de un emocionante juego mientras animamos a nuestros equipos favoritos.</p>
+                    <p>Miercoles 1 de octubre 8:00p.m</p>
+        </div>
+    </section>
+        </dvi>
+        <dvi id ="Reservas"class ="contenido">
+            <main class="reservation-container">
+        <h1>Realiza tu Reservación</h1>
+        <p>Asegura tu lugar en Shelbys Bar. ¡Te esperamos!</p>
+
+        <form >
+            <div class="form-group">
+                <label for="fullName">Nombre Completo</label>
+                <input type="text">
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="phone">Número de Teléfono</label>
+                    <input type="tel" min=" 10" max="10">
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo Electrónico</label>
+                    <input type="email">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="date">Fecha de la Reserva</label>
+                    <input type="date">
+                </div>
+                <div class="form-group">
+                    <label for="time">Hora de la Reserva</label>
+                    <input type="time">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="people">Número de Personas</label>
+                    <input type="number">
+                </div>
+            </div>
+
+            <button type="submit" class="submit-btn">Confirmar Reserva</button>
+        </form>
+    </main>
+        </dvi>
+        <dvi id ="ubicación"class ="contenido">
+            <main class="location-section">
+                <h2>Ubicación</h2>
+                <div class="location-content">
+                    <div class="map-container">
+                        <img src="src/images/Captura de pantalla 2025-09-29 212726.png" alt="Mapa de ubicación del bar Shamana Pachuca">
+                    </div>
+                <div class="text-container">
+                    <h3>No faltes a la fiesta!!</h3>
+                    <p>Aquí te decimos como llegar:</p>
+                    <p>Shamana Pachuca se encuentra en la Zona Plateada de Pachuca de Soto, Hidalgo. La dirección exacta es Camino Real de la Plata #100, interior 163 B. Es una zona comercial y de entretenimiento conocida en la ciudad, por lo que no debería ser difícil de ubicar una vez que estés en esa área.</p>
+                    <a href="https://maps.app.goo.gl/nraQ1tMpy2nHxP2w6" target="_blank" class="map-link">
+                        Ver en Google Maps
+                    </a>
+                </div>
+        </div>
+    </main>
+        </dvi>
+        <dvi id ="Rsenas"class ="contenido">
+            <div class="reseña-contenedor">
+
+                <h1>¡Deja tu opinión sobre Shelbys Bar!</h1>
+
+                <div class="estrellas-rating">
+                    <input type="radio" id="estrella5" name="rating" value="5"><label for="estrella5" class="fas fa-star"></label>
+                    <input type="radio" id="estrella4" name="rating" value="4"><label for="estrella4" class="fas fa-star"></label>
+                    <input type="radio" id="estrella3" name="rating" value="3"><label for="estrella3" class="fas fa-star"></label>
+                    <input type="radio" id="estrella2" name="rating" value="2"><label for="estrella2" class="fas fa-star"></label>
+                    <input type="radio" id="estrella1" name="rating" value="1"><label for="estrella1" class="fas fa-star"></label>
+                </div>
+
+                <form class="reseña-formulario">
+                    <div class="form-group">
+                        <label for="nombre">Tu nombre:</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="opinion">Tu Reseña:</label>
+                        <textarea id="opinion" name="opinion" rows="5" placeholder="Escribe aquí tu experiencia..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Enviar Reseña</button>
+                </form>
+
+            </div>
+        </div>
+
+    </main>
+
+    <script>
+        function mostrarContenido(idContenido, event) {
+            // Previene que el enlace recargue la página
+            event.preventDefault();
+
+            // --- 1. Ocultar todos los divs de contenido ---
+            document.querySelectorAll('.contenido').forEach(div => {
+                div.style.display = 'none';
+            });
+
+            // --- 2. Quitar la clase 'active' de todos los enlaces ---
+            document.querySelectorAll('nav a').forEach(enlace => {
+                enlace.classList.remove('active');
+            });
+
+            // --- 3. Mostrar el div de contenido seleccionado ---
+            document.getElementById(idContenido).style.display = 'block';
+
+            // --- 4. Añadir la clase 'active' al enlace en el que se hizo clic ---
+            event.currentTarget.classList.add('active');
+        }
+
+
+
+
+        document.addEventListener('DOMContentLoaded', function () {
+  const carrusel = document.querySelector('.carrusel');
+  const slides = document.querySelectorAll('.slide');
+  const prevBtn = document.getElementById('prevBtn');
+  const nextBtn = document.getElementById('nextBtn');
+
+  // Se añadió un chequeo para los botones para prevenir errores
+  if (!carrusel || slides.length === 0 || !prevBtn || !nextBtn) {
+    console.error('No se encontraron todos los elementos del carrusel.');
+    return;
+  }
+
+  let index = 0;
+
+  function update() {
+    // Mueve el track al slide correspondiente
+    carrusel.style.transform = `translateX(${-index * 100}%)`;
+  }
+
+  nextBtn.addEventListener('click', () => {
+    index = (index + 1) % slides.length;
+    update();
+  });
+
+  prevBtn.addEventListener('click', () => {
+    index = (index - 1 + slides.length) % slides.length;
+    update();
+  });
+
+  // Init
+  update();
+});
+    </script>
+</body>
+
+</html>
